@@ -25,4 +25,6 @@ This is an implementation sprint, not a smart-contract audit, legal/tax advice, 
 - [Stablecoin checkout integration checklist](https://github.com/EzequielLech/EzequielLech/blob/main/STABLECOIN-CHECKOUT-CHECKLIST.md) — practical guidance on payment verification, order states, idempotency, webhooks, and x402.
 
 ## Contact
-Use the written project intake above for a fixed-scope checkout integration. For open-source questions, use the relevant repository's GitHub Issues.
+- Written project intake (Checkout Sprint): https://chainguard-studio-production.up.railway.app/checkout-sprint
+- LinkedIn: https://www.linkedin.com/in/ezequiellech/
+- Open-source questions: open an issue in the relevant repository.
