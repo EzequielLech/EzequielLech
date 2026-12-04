@@ -1,25 +1,21 @@
 # Ezequiel Lech
 
-**Senior Python & Web3 Backend Engineer** — FastAPI, asyncio, AI agent infrastructure (MCP), and non-custodial payment verification systems.
+Backend & Systems Engineer focused on Python, FastAPI, asyncio, AI agent runtime tooling, and non-custodial crypto payment verification.
 
-## Selected Open-Source Work
+## Projects
 
-- **[PayGate](https://github.com/EzequielLech/paygate-usdt)** — Non-custodial stablecoin checkout SDKs (Python & TypeScript), FastAPI/Express x402 paywall middleware, hosted invoices, and HMAC-SHA256 signed webhooks across EVM (Base, Arbitrum, Polygon) and Solana.
-- **[ChainGuard MCP](https://github.com/EzequielLech/chainguard-mcp)** — Web3 and Model Context Protocol (MCP) security tools with a GitHub Actions SARIF PR gate.
-- **[x402 MCP Paywall Starter](https://github.com/EzequielLech/x402-mcp-paywall-starter)** — FastAPI and Node.js starter template for HTTP 402 payment-gated APIs and MCP tools.
+- **[BurnCap](https://github.com/EzequielLech/burncap)** — Zero-dependency Python 3.10+ local HTTP/SSE proxy, runaway loop circuit breaker, and `PreToolUse` safety hook for Claude Code, Cursor, OpenClaw, and LangGraph. ([Live relay](https://burncap-production.up.railway.app))
+- **[PayGate](https://github.com/EzequielLech/paygate-usdt)** — Non-custodial USDT/USDC checkout SDKs (Python & TypeScript), FastAPI/Express HTTP 402 middleware, and HMAC-SHA256 signed webhooks across Base, Polygon, Arbitrum, and Solana.
+- **[ChainGuard MCP](https://github.com/EzequielLech/chainguard-mcp)** — Security analysis tools exposed over Model Context Protocol (MCP) with GitHub Actions SARIF reporting.
 
-## Engineering Notes
+## Notes
 
-- **[Stablecoin Checkout Integration Checklist](https://github.com/EzequielLech/EzequielLech/blob/main/STABLECOIN-CHECKOUT-CHECKLIST.md)** — Server-side verification patterns for order binding, exact contract/unit checks, pending-vs-paid states, idempotent fulfillment, and signed webhooks.
+- [Stablecoin Checkout Integration Checklist](https://github.com/EzequielLech/EzequielLech/blob/main/STABLECOIN-CHECKOUT-CHECKLIST.md) — Order binding, exact contract/unit verification, pending-vs-paid states, idempotent fulfillment, and signed webhooks.
 
 ## Stack
 
-- **Backend:** Python 3.10+, FastAPI, asyncio, Pydantic v2, httpx, SQLAlchemy, TypeScript / Node.js
-- **AI & Agents:** Model Context Protocol (MCP), tool routing, deterministic validation layers, OpenTelemetry
-- **Data & Infra:** PostgreSQL, SQLite, Redis, Docker, GitHub Actions, Railway
+Python 3.10+ · FastAPI · asyncio · TypeScript · PostgreSQL · SQLite · Redis · Docker · Railway
 
 ## Contact
 
-- **LinkedIn:** https://www.linkedin.com/in/ezequiellech/
-- **Integrations & Consulting:** https://chainguard-studio-production.up.railway.app/checkout-sprint
-- **Open-source issues:** open an issue in the relevant repository.
+- LinkedIn: https://www.linkedin.com/in/ezequiellech/
