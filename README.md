@@ -1,6 +1,6 @@
 # Ezequiel Lech
 
-Founder at **[TAVLO](https://tavlo-studio.vercel.app)** · Systems & Backend Engineer building multi-tenant operational software, AI runtime guardrails, and non-custodial payment infrastructure.
+Founder at **[TAVLO](https://tavlo-studio.vercel.app)** ([@tavlohq](https://www.instagram.com/tavlohq/)) · Systems & Backend Engineer building multi-tenant operational software, AI runtime guardrails, and non-custodial payment infrastructure.
 
 ## Operational Software — TAVLO
 
@@ -23,5 +23,6 @@ TypeScript · React · Python 3.10+ · FastAPI · PostgreSQL (Row-Level Security
 ## Contact
 
 - TAVLO: [tavlo-studio.vercel.app](https://tavlo-studio.vercel.app)
+- Instagram: [@tavlohq](https://www.instagram.com/tavlohq/)
 - LinkedIn: [linkedin.com/in/ezequiellech](https://www.linkedin.com/in/ezequiellech/)
 - Email: ezequiellich44@gmail.com
