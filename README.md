@@ -1,29 +1,28 @@
 # Ezequiel Lech
 
-Founder at **[TAVLO](https://tavlo-studio.vercel.app)** ([@tavlohq](https://www.instagram.com/tavlohq/)) · Systems & Backend Engineer building multi-tenant operational software, AI runtime guardrails, and non-custodial payment infrastructure.
+**Systems & Backend Engineer** (`Python / FastAPI / TypeScript / PostgreSQL`) building deterministic AI runtime infrastructure, Model Context Protocol (MCP) servers, and non-custodial Web3/fiat payment pipelines.
 
-## Operational Software — TAVLO (v2.3)
+> **Solo Contractor Availability:** Open for **hourly debugging sprints and scoped backend/Web3 projects** (individual contributor only — no agencies, fast async delivery).  
+> Contact: [`ezequiellich44@gmail.com`](mailto:ezequiellich44@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ezequiellech/)
 
-Focused systems of record for high-liability physical operations — built on **PostgreSQL Row-Level Security (RLS)**, **RFC-4180 bulk CSV migration**, and **role-isolated zero-login external magic links** ([Live Platform](https://tavlo-studio.vercel.app) · [48h Provisioning](https://tavlo-studio.vercel.app/checkout) · [Architecture & Source](https://github.com/EzequielLech/tavlo)):
+---
 
-- **[01 · TAVLO Shield](https://tavlo-studio.vercel.app/shield)** (`$299/mo`) — Subcontractor ACORD 25 COI, Workers' Comp, Additional Insured, and IRS W-9 pay-application gate for commercial general contractors · [Isolated Vendor Portal](https://tavlo-studio.vercel.app/shield?portal=vendor)
-- **[02 · TAVLO Fleet](https://tavlo-studio.vercel.app/fleet)** (`$249/mo`) — Commercial fleet & heavy-equipment uptime OS tracking dual odometer-mile and engine-hour PM intervals with 60s cab QR DVIR lockouts · [Isolated Driver DVIR Portal](https://tavlo-studio.vercel.app/fleet?portal=dvir)
-- **[03 · TAVLO Intake](https://tavlo-studio.vercel.app/intake)** (`$349/mo`) — Specialty clinic & MedSpa chair-readiness board with 48h pre-visit contraindication screening, e-signature consent, and prepaid package liability tracking · [Isolated Patient Clearance Link](https://tavlo-studio.vercel.app/intake?portal=patient)
-
-## Open-Source Developer Tooling & Payment Infrastructure
+## Core Engineering & Open-Source Systems
 
 - **[BurnCap](https://github.com/EzequielLech/burncap)** — Zero-dependency Python 3.10+ local HTTP/SSE proxy, runaway loop circuit breaker, and `PreToolUse` safety hook for Claude Code, Cursor, OpenClaw, and LangGraph ([Live Relay](https://burncap-production.up.railway.app)).
-- **[PayGate](https://github.com/EzequielLech/paygate-usdt)** — Non-custodial USDT/USDC checkout SDKs (Python & TypeScript), FastAPI/Express HTTP 402 middleware, and HMAC-SHA256 signed webhooks across Base, Arbitrum, Polygon, and Solana.
-- **[ChainGuard MCP](https://github.com/EzequielLech/chainguard-mcp)** — Security analysis tools exposed over Model Context Protocol (MCP) with GitHub Actions SARIF reporting ([Live Studio](https://chainguard-studio-production.up.railway.app)).
+- **[PayGate](https://github.com/EzequielLech/paygate-usdt)** — Non-custodial USDT/USDC/ETH/SOL checkout SDKs (Python & TypeScript), FastAPI/Express HTTP 402 (`x402 v2`) paywall middleware, on-chain `Transfer` receipt verification, and HMAC-SHA256 signed webhooks ([Live Docs](https://chainguard-studio-production.up.railway.app/paygate)).
+- **[ChainGuard MCP](https://github.com/EzequielLech/chainguard-mcp)** — Web3 transaction firewall, EIP-7702 delegation audit, Solana Token-2022 check, and MCP analysis server with GitHub Actions SARIF reporting ([Live Studio](https://chainguard-studio-production.up.railway.app)).
+- **[TAVLO Multi-Tenant Core](https://github.com/EzequielLech/tavlo)** — Multi-tenant B2B operations architecture on PostgreSQL Row-Level Security (RLS), role-isolated external portals, RFC-4180 CSV ingestion, and live Whop card + USDC settlement ([Live Demo](https://tavlo-studio.vercel.app)).
 
-## Stack
+## Technical Stack
 
-TypeScript · React 19 · Python 3.10+ · FastAPI · PostgreSQL (Row-Level Security) · Redis · Docker
+- **Backend & Runtimes:** Python 3.10+, FastAPI, `asyncio`, Node.js, TypeScript, REST / SSE / Streamable-HTTP MCP
+- **Data & Auth:** PostgreSQL (Row-Level Security, atomic integer accounting), SQLite+FTS5, Redis, Supabase
+- **Web3 & Payments:** EVM (`Base`, `Arbitrum`, `Polygon`, `ETH`), `Solana`, `x402 v2`, `HMAC-SHA256` webhooks, `Whop` checkout integration
+- **Frontend & Tooling:** React 19, TypeScript, Vite, Tailwind, Vitest, Pytest, Docker, Railway, Vercel
 
-## Contact & Commercial Desk
+## Direct Contact
 
-- **TAVLO Platform:** [tavlo-studio.vercel.app](https://tavlo-studio.vercel.app)
-- **Deploy a Dedicated Tenant:** [tavlo-studio.vercel.app/checkout](https://tavlo-studio.vercel.app/checkout)
-- **Instagram:** [@tavlohq](https://www.instagram.com/tavlohq/)
-- **LinkedIn:** [linkedin.com/in/ezequiellech](https://www.linkedin.com/in/ezequiellech/)
 - **Email:** `ezequiellich44@gmail.com`
+- **LinkedIn:** [linkedin.com/in/ezequiellech](https://www.linkedin.com/in/ezequiellech/)
+- **GitHub:** [github.com/EzequielLech](https://github.com/EzequielLech)
